@@ -1,0 +1,50 @@
+@use './variables' as *;
+@use './reset';
+
+@font-face {
+	font-family: 'Geist Mono';
+	src: url('../fonts/GeistMono-Regular.woff2') format('woff2'), url('../fonts/GeistMono-Regular.woff') format('woff');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+// Tokens shared with glid.cash.
+:root {
+	--bgcolor: #111;
+	--primarycolor: #fff;
+	--grey: #bababa;
+	--card: #282828;
+	--radius: .6vw;
+	--radius-l: .9vw;
+	--edge: 1.875vw;
+	--font-sans: Helvetica, Arial, sans-serif;
+	--font-mono: 'Geist Mono', ui-monospace, monospace;
+}
+
+html, body {
+	margin: 0;
+	height: 100%;
+	background-color: #000;
+	overflow: hidden;
+}
+
+html {
+	color: var(--primarycolor);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+body {
+	background: var(--bgcolor);
+	font-family: var(--font-sans);
+	letter-spacing: -.02em;
+}
+
+@media (max-width: $break-s) {
+	:root {
+		--radius: 8px;
+		--radius-l: 12px;
+		--edge: 10px;
+	}
+}

@@ -1,0 +1,45 @@
+The code of the Glid Preview Engine is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International Public License (CC BY-NC 4.0), the
+same licence as the Glid iPhone app and the glid.cash website.
+
+Copyright (c) 2026 STUD LONDON LTD
+
+The full, legally binding text is at
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+and applies to the source code in this repository. It does not apply to the
+parts listed under "Not covered" below. What follows is a plain summary and
+does not replace it.
+
+You may:
+
+  - Share: copy and redistribute the code in any medium or format.
+  - Adapt: remix, change and build on the code.
+
+On these conditions:
+
+  - Credit: name the author, link to the licence and say if you made changes.
+    Do it in any reasonable way, but never so that it looks as if we endorse
+    you or what you did with it.
+
+  - Non-commercial use only: you may not use the code, or anything built from
+    it, for commercial purposes. That includes selling it, or offering it or a
+    derivative as a paid product or service.
+
+  - No further restrictions: you may not add legal terms or technical
+    measures that stop others doing anything this licence allows.
+
+Commercial use: if you want to use the code in something you sell, or in a paid
+service, ask for a separate licence at hello@stud.house.
+
+Not covered:
+
+  - Original images and Glid branding (the name "Glid", the Glid logo, the
+    favicons and the default app screen in public/img/screen_s.jpg). All rights
+    in these are reserved by STUD LONDON LTD. A fork must use its own name, logo
+    and images.
+  - Third-party assets, which keep their own licences, as listed in README.md
+    (the 3D phone model and the Geist Mono font).
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE
+AND NON-INFRINGEMENT.
